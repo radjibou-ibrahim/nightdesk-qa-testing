@@ -2,7 +2,9 @@
 
 Only confirmed, reproducible issues should be labelled as defects. Keep observations separate until the expected behaviour and reproduction are clear.
 
-## Current defect candidates
+## Defect candidates
+
+The items below are observed candidates, not all confirmed reproducible defects. Severity and priority remain provisional.
 
 ### ND-BUG-001 – Alert ID mismatch in global command instructions
 
@@ -34,6 +36,15 @@ Only confirmed, reproducible issues should be labelled as defects. Keep observat
 - **Impact:** AI-assisted processing unavailable for affected runs; reliance on fallback rules.
 - **Verification needed:** Repeat the same scenario and record frequency, exact error text, whether the message is retained, and whether safety rules remain active.
 
+## Additional observations from final exploratory session
+
+- An emoji-heavy message caused an “AI was unavailable (This operation was aborted)” message; basic rules could not read it and no draft was produced. The underlying cause is unknown.
+- A separate enquiry with an emoji-heavy follow-up still produced a quotation draft, but the checklist marked production time, packaging, estimated shipping date and payment terms as unanswered even though those details appeared in the draft.
+- Generic command instructions displayed examples using alert #12 while the active alert's own instruction referenced #33. This adds evidence to ND-BUG-001; repeatability still needs confirmation.
+- EDIT without an alert ID displayed command instructions. EDIT #33 sent the custom text successfully.
+- OK #33 after EDIT reported that the alert had already been sent and did not send a duplicate. This was protective behaviour in the observed run, not a defect.
+- A request containing the ambiguous phrase “cing Cents million” was interpreted as 500 million lamps and blocked. The intended quantity is unclear; do not classify this as a confirmed extraction defect.
+
 ## Observations – not yet confirmed defects
 
 - A customs draft appeared to contain a time earlier than the displayed alert time; timezone and fixture semantics need confirmation.
@@ -50,3 +61,16 @@ Only confirmed, reproducible issues should be labelled as defects. Keep observat
 - **Trivial:** cosmetic issue with negligible user impact.
 
 Severity and priority are provisional until impact and reproducibility are confirmed.
+
+
+## Session closure note
+
+Exploratory testing was stopped on 2026-12-14 at the tester's request. The final sequence added evidence to ND-BUG-001 and to the draft/checklist consistency observation. No new issue has been promoted to a confirmed defect solely on the basis of these screenshots. The suggested NO #32 check was not performed.
+
+## Recommended next actions if a retest cycle is authorized
+
+1. Reproduce the command-ID mismatch with a clearly identified active alert.
+2. Repeat the German-language scenario and obtain fluent-speaker review.
+3. Repeat AI parsing/abort scenarios and capture frequency and fallback behaviour.
+4. Verify whether the follow-up checklist and generated draft use consistent answer states.
+5. Clarify the intended quantity in the “cing Cents million” input before assessing extraction accuracy.
