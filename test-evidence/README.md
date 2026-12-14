@@ -20,4 +20,4 @@ Examples:
 - Keep the original private if redaction is needed.
 - Do not upload browser profiles, cookies, HAR files containing secrets, or raw logs with tokens.
 
-The repository currently contains no screenshots. Add approved evidence after review.
+Four screenshot files are currently committed in `screenshots/`. See [the screenshot evidence index](screenshots/README.md) for the finding-to-file mapping. Publication should remain within the scope authorized by the project owner.
