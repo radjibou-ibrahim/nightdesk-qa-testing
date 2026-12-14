@@ -41,7 +41,7 @@ I recorded observed results, identified defect candidates and prepared reproduci
 - Test execution log
 - Exploratory test charters
 - Defect register and bug report template
-- Interim QA test summary
+- Consolidated exploratory QA test summary
 
 ## Tools and methods
 
