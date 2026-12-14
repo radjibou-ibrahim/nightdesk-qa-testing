@@ -5,7 +5,7 @@
 - Project: NightDesk
 - Test type: Manual functional and exploratory testing
 - Environment: Vendor-provided sandbox
-- Status: In progress
+- Status: Exploratory session closed; open findings require retest
 - Tester: Radjibou Ibrahim
 - Last updated: 2026-12-14
 
@@ -62,9 +62,9 @@ These statements are based on written confirmation from the project contact and 
 
 ## 8. Exit criteria
 
-The guided test cycle can be considered complete when:
+The exploratory test cycle was closed on 2026-12-14. The following exit criteria were addressed:
 - Planned scenarios have a recorded result or a documented reason they were not run.
-- Each confirmed defect has reproducible steps and evidence.
+- Defect candidates and unconfirmed observations are documented separately with available screenshot evidence. Reproducibility remains to be confirmed for open candidates.
 - Unconfirmed observations are clearly labelled.
 - An interim or final summary is prepared.
 - Outstanding risks and limitations are communicated.
