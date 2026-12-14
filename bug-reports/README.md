@@ -14,7 +14,7 @@ The items below are observed candidates, not all confirmed reproducible defects.
 - **Observation:** During a run where the active alert was #14, some global/help instructions displayed command examples using #12, while the alert-specific instruction referenced #14. A command using the wrong ID was rejected as belonging to another trainee; the correct ID worked.
 - **Expected:** Instructions should reference the active alert ID or clearly state that the user must copy the ID from the alert.
 - **Impact:** User confusion and avoidable rejected commands.
-- **Evidence:** `test-evidence/screenshots/ND-BUG-001-alert-id-mismatch.jpg` (prepared for upload).
+- **Evidence:** [`id-mismatch.jpg`](../test-evidence/screenshots/id-mismatch.jpg).
 
 ### ND-BUG-002 – Incomplete German translation of quotation
 
@@ -24,7 +24,7 @@ The items below are observed candidates, not all confirmed reproducible defects.
 - **Observation:** In the German buyer scenario, the greeting/introduction appeared in German while product/price, production and payment details remained in English.
 - **Expected:** The full customer-facing message should follow the selected language, except for terms intentionally retained in their standard form.
 - **Impact:** Reduced clarity and professionalism for the buyer.
-- **Evidence:** `test-evidence/screenshots/ND-BUG-002-german-translation.jpg` (prepared for upload). **Verification needed:** Have a fluent German reviewer assess the complete message and distinguish intentional technical terms from untranslated prose.
+- **Evidence:** [`german-translation.jpg`](../test-evidence/screenshots/german-translation.jpg). **Verification needed:** Have a fluent German reviewer assess the complete message and distinguish intentional technical terms from untranslated prose.
 
 ### ND-BUG-003 – AI JSON parsing error during enquiry processing
 
@@ -34,7 +34,7 @@ The items below are observed candidates, not all confirmed reproducible defects.
 - **Observation:** The interface displayed an AI parsing error: “Expected double-quoted property name in JSON…” and indicated fallback behaviour. This was observed during a suspicious bank-account-change scenario. A later MOQ scenario also showed AI unavailability/fallback messaging.
 - **Expected:** AI output should be parsed reliably; if processing fails, the user should receive a clear and safe fallback without losing the enquiry.
 - **Impact:** AI-assisted processing unavailable for affected runs; reliance on fallback rules.
-- **Evidence:** `test-evidence/screenshots/ND-BUG-003-ai-json-parsing-error.jpg` (prepared for upload). **Verification needed:** Repeat the same scenario and record frequency, exact error text, whether the message is retained, and whether safety rules remain active.
+- **Evidence:** [`ai-json-error.jpg`](../test-evidence/screenshots/ai-json-error.jpg). **Verification needed:** Repeat the same scenario and record frequency, exact error text, whether the message is retained, and whether safety rules remain active.
 
 ## Additional observations from final exploratory session
 
@@ -63,7 +63,7 @@ The items below are observed candidates, not all confirmed reproducible defects.
 Severity and priority are provisional until impact and reproducibility are confirmed.
 
 
-**Additional screenshot:** `test-evidence/screenshots/ND-OBS-004-draft-checklist-mismatch.jpg` documents the draft/checklist inconsistency observation; it is not currently classified as a confirmed defect.
+**Additional screenshot:** [`checklist-mismatch.jpg`](../test-evidence/screenshots/checklist-mismatch.jpg) documents the draft/checklist inconsistency observation; it is not currently classified as a confirmed defect.
 
 ## Session closure note
 
