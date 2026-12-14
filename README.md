@@ -2,7 +2,7 @@
 
 QA portfolio project for **NightDesk**, an AI-assisted workflow for handling exporters' buyer enquiries. This repository documents manual functional checks, exploratory testing, multilingual response validation, business-rule checks, fraud-warning behaviour and observed defects.
 
-> **Project status:** Exploratory testing in progress. This repository records observations made in the supplied sandbox; it is not a certification of product security or production readiness.
+> **Project status:** Exploratory test session closed (2026-12-14); findings documented and open candidates require retest. This repository records observations made in the supplied sandbox; it is not a certification of product security or production readiness.
 
 ## Scope
 - Buyer enquiry intake and alert creation
@@ -23,9 +23,10 @@ QA portfolio project for **NightDesk**, an AI-assisted workflow for handling exp
 | `test-cases/exploratory-charter.md` | Exploratory missions to continue |
 | `bug-reports/README.md` | Defect register and reporting rules |
 | `bug-reports/bug-report-template.md` | Reusable defect template |
-| `docs/qa-test-summary-report.md` | Interim summary; update after testing |
+| `docs/qa-test-summary-report.md` | Consolidated exploratory QA summary |
 | `portfolio/case-study.md` | Portfolio case study draft |
 | `test-evidence/README.md` | Evidence naming and privacy rules |
+| `test-evidence/screenshots/` | Uploaded screenshot evidence for selected findings |
 
 ## Test approach
 Testing is performed manually in the vendor-provided sandbox. Findings are classified as:
@@ -44,9 +45,9 @@ A screenshot or reproducible evidence should support each defect. Distinguish co
 - Test results are based on the observed sandbox session and may change as the product is updated.
 
 ## Current status
-The initial guided checks covered owner commands, quotation editing/approval/rejection, MOQ handling, multilingual scenarios, fraud warnings, status/list commands and customs-document discrepancy presentation. Further exploratory testing is planned.
+The exploratory session covered 28 documented scenarios. Four screenshot files are committed under `test-evidence/screenshots/`. Three defect candidates and additional unconfirmed observations remain documented; retesting requires a new authorized cycle.
 
-See [the execution log](test-cases/test-execution-log.md), [exploratory charter](test-cases/exploratory-charter.md) and [interim summary](docs/qa-test-summary-report.md).
+See [the execution log](test-cases/test-execution-log.md), [exploratory charter](test-cases/exploratory-charter.md) and [QA summary report](docs/qa-test-summary-report.md).
 
 ## Author
 **Radjibou Ibrahim** – QA Tester | Functional & Exploratory Testing
