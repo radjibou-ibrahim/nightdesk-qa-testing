@@ -1,6 +1,6 @@
 # Test Execution Log – NightDesk
 
-**Status:** Initial guided checks recorded; exploratory testing continues.  
+**Status:** Exploratory test session closed; results consolidated. This is not a full product release sign-off.  
 **Tester:** Radjibou Ibrahim  
 **Environment:** NightDesk sandbox  
 **Date of recorded session:** 2026-12-14
@@ -75,3 +75,27 @@ The system identified Persian as the response language and the buyer-side messag
 - Explore very long inputs, unusual characters, emojis, rapid messages, changed buyer intent and duplicate submissions.
 - Verify exact timezone behaviour.
 - Continue customs workflow checks if time permits.
+
+
+## Additional exploratory execution – session closure (2026-12-14)
+
+| ID | Scenario | Observed result | Status |
+|---|---|---|---|
+| ND-TC-023 | Emoji-heavy buyer message | In one run, AI processing was aborted/unavailable, basic rules could not read the message and no reply was drafted. Manual owner response was requested. | PARTIAL |
+| ND-TC-024 | Commercial enquiry followed by emoji-heavy message | A draft was generated for 500 brass diya lamps at USD 20.50 each (FOB total USD 10,250). The alert said production, packaging, shipping and payment details were unanswered even though they appeared in the draft. | PARTIAL |
+| ND-TC-025 | EDIT without alert ID | Generic command instructions were displayed; no custom text was sent. | PASS – validation observed |
+| ND-TC-026 | EDIT with active alert ID #33 | Custom text was accepted; “Sent your text for #33” appeared and the buyer-side sandbox displayed the message. | PASS |
+| ND-TC-027 | OK after EDIT had already sent a message | NightDesk reported #33 had already been sent and did not send a duplicate. | PASS |
+| ND-TC-028 | Ambiguous very-large quantity phrase | “cing Cents million” was interpreted as 500 million lamps; possible-fraud/unrealistically-large-quantity warning appeared and no draft was produced. Intended quantity remains unclear. | PARTIAL |
+
+### Additional notes
+
+- The AI-aborted message confirms fallback messaging in that run, not the underlying cause.
+- Draft/checklist inconsistency is a candidate observation; UI evidence does not establish whether the details were considered verified answers.
+- EDIT #33 transmitted the custom text. It does not prove that the original quotation draft was updated or that the buyer accepted terms.
+- OK #33 after EDIT verified the duplicate-send guard in this sequence.
+- The suggested NO #32 check was not executed.
+
+## Exploratory session closure
+
+The tester ended this exploratory session on 2026-12-14. Open findings remain unverified and require a new test cycle for retesting.
