@@ -2,7 +2,7 @@
 
 **Role:** QA Tester – Manual, Functional and Exploratory Testing  
 **Product:** NightDesk – AI-assisted exporter enquiry workflow  
-**Status:** In progress
+**Status:** Exploratory test session completed; findings documented
 
 ## Project overview
 
@@ -18,7 +18,8 @@ I conducted manual checks of selected workflows, including:
 - Fraud warnings for bank-account change requests
 - Status and pending-alert commands
 - Customs-related order/document discrepancy presentation
-- AI fallback behaviour
+- AI fallback behaviour and emoji-heavy inputs
+- Large-quantity interpretation and duplicate-send protection
 
 I recorded observed results, identified defect candidates and prepared reproducible documentation.
 
@@ -28,7 +29,11 @@ I recorded observed results, identified defect candidates and prepared reproduci
 - The tested fraud scenario displayed a warning and did not draft an automatic reply.
 - A German quotation contained a mixture of German and English text.
 - Global command instructions displayed an alert ID that did not match the active alert in one observed run.
-- An AI JSON parsing error and fallback behaviour were observed and require repeat testing.
+- AI parsing/availability fallback behaviour was observed and requires repeat testing.
+- An emoji-heavy message produced an AI-aborted fallback in one run, while a separate emoji-heavy follow-up accompanied a generated draft.
+- A follow-up checklist marked details as unanswered even though those details appeared in the draft.
+- EDIT #33 sent custom text successfully; subsequent OK #33 reported that the alert had already been sent and prevented a duplicate send.
+- A very large quantity phrase was interpreted as 500 million and blocked; the intended quantity was ambiguous.
 
 ## Deliverables
 
@@ -48,4 +53,4 @@ I recorded observed results, identified defect candidates and prepared reproduci
 
 ## Important note
 
-This case study is a work in progress. Findings are based on the supplied sandbox and observed UI behaviour. It does not claim production testing, source-code review, penetration testing or independent verification of backend data. Publish this case study only within the scope authorized by the project owner.
+This case study summarizes the exploratory session completed on 2026-12-14. It remains subject to any future authorized retesting and product-owner clarification. Findings are based on the supplied sandbox and observed UI behaviour. It does not claim production testing, source-code review, penetration testing or independent verification of backend data. Publish this case study only within the scope authorized by the project owner.
